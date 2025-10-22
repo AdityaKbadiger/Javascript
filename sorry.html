@@ -1,0 +1,68 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apology</title>
+</head>
+<style>
+  .button{
+    border: none;
+    background-color: black;
+    color: white;
+    padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 15px;
+        padding-right:15px;
+        font-weight: bold;
+        border-radius: 50px;
+        cursor: pointer;
+        margin-bottom: 30px;
+
+  }
+  .button2{
+     border: none;
+    background-color: black;
+    color: white;
+    padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 15px;
+        padding-right:15px;
+        font-weight: bold;
+        border-radius: 50px;
+        cursor: pointer;
+        margin-bottom: 30px;
+
+
+  }
+
+</style>
+<body>
+
+  <h1>Please Apologize me</h1>
+  <p>First click button 1 and then 2 You can only proceed when you click button 1</p>
+   
+  <button class="button2" onclick="forgive()">
+    Apologize Your Favorite Junior
+  </button>
+   <button class="button" onclick="apolo()">
+    Apology Message
+  </button>
+  <script>
+    prompt("Please forgive me ");
+    alert("I am really sorry please forgive me");
+    function forgive(){
+      document.querySelector('.button2').innerHTML = " Thank You for forgiving me";
+       //const body = document.querySelector('body');
+      // body.innerHTML = "<p> I am really sorry for my mistake. I have heard that you are so kind. Pour some kindness and compassion to your favorite Junior so he can heal and support You a lot in future</p>";
+    }
+    function apolo(){ 
+       const body = document.querySelector('body');
+       body.innerHTML = "<p> I am really sorry for my mistake. I have heard that you are so kind. Pour some kindness and compassion to your favorite Junior so he can heal and support You a lot in future Ye khass rishta hamara esa hi rahe | apko har vakt takat deta hi rahe | bhamp ki tarah udjate hai yaha har rishte, par hamare rishte ke he dur dur tak charche, ye khass rishta hamara esa hi rahe| vo hamari senior hamesha hasta hi rahe| </p>";
+    }
+
+    
+  
+    </script>
+  
+</body>
+</html>

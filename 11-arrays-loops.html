@@ -1,0 +1,44 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arrays and Loops</title>
+</head>
+<body>
+  <p>to do list</p>
+  <input type="add your task" placeholder="add your task" class="task-input">
+  <button onclick="addtask()">add</button>
+  <script>
+   const myarray=['hi',2,'hello'];
+   console.log(myarray[0]);
+   console.log(myarray.splice(0,1));
+   //it pringts the first element and removes it from the array
+   myarray.push('new one');
+   console.log(myarray);
+   function addtask(){
+   let list=[];
+      const inputElement =document.querySelector('.task-input');
+   list.push(inputElement.value);
+   console.log(list);
+   }
+  const num=[1, 1,5 ,29];
+  let sum=0;
+  for(let i=0; i<num.length; i++){
+    sum = sum + num[i];
+  }
+  console.log(sum);
+  let doubled =[];
+  
+  for (let i=0; i<num.length; i++){
+   const n = num[i];
+   doubled.push(n * 2);
+
+   // console.log(doubled); 
+    
+  }
+  console.log(doubled);
+  
+  </script>
+  
+</body>
+</html>

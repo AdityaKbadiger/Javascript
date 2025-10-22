@@ -1,0 +1,23 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <button onclick="subscribe();" class="subscribe-button">subscribe</button>
+  <script>
+    function subscribe(){
+      const buttonElement =document.querySelector('.subscribe-button');
+      if(buttonElement.innerHTML === 'subscribe'){
+        buttonElement.innerHTML = 'subscribed';
+        buttonElement.classList.add('is-subscribed');
+      }else{
+        buttonElement.innerHTML ='subscribe';
+        buttonElement.classList.remove('is-subscribed');
+      }
+      }
+  </script>
+
+</body>
+</html>

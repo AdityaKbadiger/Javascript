@@ -1,0 +1,41 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM project</title>
+  </head>
+  <body>
+    <h3>Youtube subscribe button</h3>
+    <button class="js-subscribe" onclick="subscribe();">Subscribe</button>
+    <h4>rock paper scissor button</h4>
+    <button>click here</button>
+    <p>Amazon shipping calculator</p>
+    <input class="js-cost-input" placeholder="Cost of order">
+    <button onclick="calculateTotal">Calculate</button>
+    <p class="js-total-cost"></p>
+    <script>
+      function calculateTotal(){
+        let inputElement= Number(document.querySelector('.js-cost-input'))
+        let cost =inputElement.value;
+        if (cost < 40){
+          cost = cost + 10;
+        } else if (cost >=40 && cost <=100){
+          cost = cost +5;
+        }else if (cost > 100){
+          cost = cost +0;
+        }
+        document.querySelector('.js-total-cost')
+        .innerHTML= `${cost}`;
+      }
+      function subscribe() {
+        let subscribebutton = document.querySelector(".js-subscribe");
+        if (subscribebutton.innerText == "Subscribe") {
+          subscribebutton.innerText = "Subscribed";
+        } else if ((subscribebutton.innerText = "Subscribed")) {
+          subscribebutton.innerText = "Subscribe";
+        }
+      }
+    </script>
+  </body>
+</html>
+                    

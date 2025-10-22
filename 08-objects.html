@@ -1,0 +1,61 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>objects</title>
+  </head>
+  <body>
+    <script>
+      //objects are a way to store multiple values in a single variable
+      //objects are a collection of key value pairs
+      //objects are created using curly braces
+     /*const person = {
+        name: 'Aditya',
+        age: 34,
+      }
+      console.log(person);
+      console.log(person.name);
+      console.log(person.age);
+      // Add this line to declare the 'product' variable as an empty object
+      person.name ='Aditya badiger';
+      console.log(person.name);
+      delete person.age;
+      console.log(person);
+      */let product2={
+        price: 100,
+      
+        name:'shirt',
+        ['deliverytime']: '5pm',
+        price:1000,
+        rating:{
+          starts: 5,
+          count: 100,
+        },
+        //fun: function function1(){
+          //console.log('function inside objects');
+          //this is nothing but a method every function is a method in js
+          //this is a method inside an object
+        }
+        //object plus function is called a method
+      
+        //
+      //
+      console.log(JSON.stringify(product2));
+      
+      product2.fun();
+      console.log(product2);
+      console.log(product2.name);
+      console.log(product2['name']);
+      console.log(product2['deliverytime']);
+      console.log(product2.deliverytime);
+      console.log(product2.price)
+      console.log(product2.rating.starts);
+      
+      
+  
+  
+      //this is called bracket notation used for p
+      
+    </script>
+  </body>
+  </html>

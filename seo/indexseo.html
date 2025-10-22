@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="scriptseo.js">
+  <link rel="stylesheet" href="styleseo.css">
+</head>
+<body>
+  <div class="container">
+    <h1>SEO AI Assistant</h1>
+    
+    <div class="tab-container">
+      <button class="tab-button active" data-tab="analysis">Page Analysis</button>
+      <button class="tab-button" data-tab="keywords">Keywords</button>
+      <button class="tab-button" data-tab="backlinks">Backlinks</button>
+    </div>
+    
+    <div id="analysis" class="tab-content active">
+      <button id="analyze-btn">Analyze Current Page</button>
+      <div id="analysis-results" class="results"></div>
+    </div>
+    
+    <div id="keywords" class="tab-content">
+      <input type="text" id="keyword-input" placeholder="Enter seed keyword">
+      <button id="keyword-btn">Get Suggestions</button>
+      <div id="keyword-results" class="results"></div>
+    </div>
+    
+    <div id="backlinks" class="tab-content">
+      <input type="text" id="url-input" placeholder="Enter URL to check">
+      <button id="backlink-btn">Check Backlinks</button>
+      <div id="backlink-results" class="results"></div>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

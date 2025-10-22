@@ -1,0 +1,78 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock paper scissors game</title>
+  <style>
+
+  </style>
+</head>
+<body>
+  <p>Rock paper scissors</p>
+  
+
+  <button onclick="
+    //console.log(pickComputerMove());
+    // it basically prints the resturn value
+    //to use the computermove variable outside the function, we need to declare it outside the function as a global variable bcz after functin the computermove is used in if else statements also
+    
+    const computermove = pickComputerMove()
+    let result ='';
+    
+    if (computermove==='rock'){
+      result ='Tie';     
+      }else if(computermove==='paper'){
+        result = 'You Lose';
+      }else if (computermove === 'scissors'){
+        result = 'You Win';
+      }
+      alert(`You picked rock. Computer picked ${computermove}. ${result}`);">Rock</button>
+   
+    
+  <button onclick="
+    pickComputerMove();
+    let result ='';
+    
+    if (computermove==='rock'){
+      result ='You Win';     
+      }else if(computermove==='paper'){
+        result = 'Tie';
+      }else if (computermove === 'scissors'){
+        result = 'You Lose';
+      }
+      alert(`You picked paper. Computer picked ${computermove}. ${result}`);
+      ">Paper</button>
+  <button onclick=" 
+  pickComputerMove();
+  let result ='';
+  
+  if (computermove==='rock'){
+    result ='You Lose';     
+    }else if(computermove==='paper'){
+      result = 'You Win';
+    }else if (computermove === 'scissors'){
+      result = 'Tie';
+    }
+    alert(`You picked scissors. Computer picked ${computermove}. ${result}`);">scissors</button>
+  <script>
+    //it can be used anywhere else in the code
+
+    function pickComputerMove(){
+      let computermove ='';
+      const randomnumber=Math.random();
+    if(randomnumber>=0 && randomnumber<1/3){
+      computermove='rock';
+    }else if(randomnumber>1/3 && randomnumber<2/3){
+      computermove = 'scissors';
+    } else if (randomnumber>=2/3 && randomnumber<1){
+    computermove='paper';
+    } 
+    return computermove;
+    //code will run after the return statement
+
+    }
+
+
+  </script>
+</body>
+</html>
